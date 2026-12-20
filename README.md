@@ -11,9 +11,9 @@
   <a href="https://kirchhausen.hms.harvard.edu/people/arkash-jain-ms-bs"><img alt="Harvard" src="https://img.shields.io/badge/Harvard-Kirchhausen_Lab-A41034?style=flat-square&labelColor=0A1628"></a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img alt="Streak" src="https://streak-stats.demolab.com?user=ArkashJ&theme=tokyonight&hide_border=true&cache_seconds=86400">
-</p>
+</p> -->
 
 ---
 ### Now
